@@ -28,8 +28,13 @@
   },
   "depends": {
     "fabricloader": ">=${loader_version}",
-    "fabric-api": "*",
+    "fabric-api": ">=0.170.1",
     "minecraft": ">=26.4 <26.5",
     "java": ">=25"
+  },
+  "recommends": {
+    "sodium": "*",
+    "iris": "*",
+    "lambdynamiclights": "*"
   }
 }
