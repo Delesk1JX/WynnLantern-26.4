@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "wynnlantern",
+  "version": "${version}",
+  "name": "WynnLantern [Unofficial Port]",
+  "description": "Unofficial port of WynnLantern for Minecraft 26.4-26.4.1. Adds a client-side lantern and torch you can toggle with keybinds.",
+  "authors": [
+    "Amicia-Dev"
+  ],
+  "contributors": [
+    "Delesk1JX"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/wynnlantern-unofficial-port",
+    "sources": "https://github.com/Delesk1JX/WynnLantern-26.4",
+    "issues": "https://github.com/Delesk1JX/WynnLantern-26.4/issues"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "icon": "assets/wynnlantern/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.amicia.wynnlantern.client.WynnlanternClient"
+    ],
+    "main": [
+      "org.amicia.wynnlantern.Wynnlantern"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": ">=26.4 <26.5",
+    "java": ">=25"
+  }
+}

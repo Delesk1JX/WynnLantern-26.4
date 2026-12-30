@@ -1,0 +1,18 @@
+WynnLantern [Unofficial Port]
+
+Original WynnLantern by Amicia-Dev:
+  https://modrinth.com/mod/wynnlantern
+  https://github.com/Amicia-Dev/WynnLantern
+
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0), see LICENSE.
+
+This is an unofficial port for Minecraft 26.4 and 26.4.1, maintained by Delesk1JX.
+It is not affiliated with or endorsed by Amicia-Dev.
+
+Changes from the original:
+- Updated the client code for Minecraft 26.4 / 26.4.1 and the matching Fabric API.
+- Migrated Yarn names to official Mojang names.
+- Added a standard Gradle and Fabric Loom build.
+- Removed unused datagen, mixin, and ModMenu entrypoint configuration.
+- Updated project metadata and documentation for this unofficial port.
