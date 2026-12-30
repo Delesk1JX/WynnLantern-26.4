@@ -12,6 +12,7 @@ This project is not affiliated with or endorsed by Amicia-Dev. Please do not rep
 - Added a standard Gradle and Fabric Loom build.
 - Removed unused datagen, mixin, and ModMenu entrypoint configuration.
 - Updated metadata and documentation for this unofficial port.
+- Added Russian localization for keybind names.
 - Gameplay logic is unchanged from WynnLantern 1.6.
 
 ## Requirements

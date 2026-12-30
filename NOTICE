@@ -16,3 +16,4 @@ Changes from the original:
 - Added a standard Gradle and Fabric Loom build.
 - Removed unused datagen, mixin, and ModMenu entrypoint configuration.
 - Updated project metadata and documentation for this unofficial port.
+- Added Russian localization for keybind names.
